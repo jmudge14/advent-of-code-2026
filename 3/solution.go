@@ -93,7 +93,7 @@ func main () {
             maxSize := intMin(leftRows, leftCols)
                 
             for k := 1; k < maxSize; k++ {
-                fmt.Printf("Checking: (%d,%d) size %d with maxRow = %d, maxCol = %d\n",i,j,k, i+k, j+k)
+                // fmt.Printf("Checking: (%d,%d) size %d with maxRow = %d, maxCol = %d\n",i,j,k, i+k, j+k)
                 for l := 0; l < k; l++ {
                     // Check the rotations
                     topLeft     := forest[i    ][j+l  ] == '#' // Constant row, column shifts right
