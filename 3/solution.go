@@ -51,7 +51,7 @@ func main () {
         fmt.Println(err)
         return
     }
-    fmt.Println(forest)
+    //fmt.Println(forest)
 
     /* Observations for Part 1:
         1. I should always count squares from the top-left corner to avoid counting the same square twice or more.
@@ -70,7 +70,7 @@ func main () {
                 if forest[i][j] == '#' && forest[i+k][j] == '#' &&
                         forest[i][j+k] == '#' && forest[i+k][j+k] == '#' {
                     squares++
-                    fmt.Printf("Found square at %d,%d of size %d\n", i,j,k+1)
+                    // fmt.Printf("Found square at %d,%d of size %d\n", i,j,k+1)
                 }
             }
         }
